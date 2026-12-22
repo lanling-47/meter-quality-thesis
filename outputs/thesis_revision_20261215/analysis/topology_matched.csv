@@ -1,0 +1,13 @@
+features,confirmed_cause_code,n,standard,alternate
+count,LCD_CONTACT,66,51,58
+count,LCD_DRIVER,139,93,91
+joint,LCD_CONTACT,66,58,32
+joint,LCD_DRIVER,139,123,117
+original,LCD_CONTACT,66,39,42
+original,LCD_DRIVER,139,112,114
+shape,LCD_CONTACT,66,51,4
+shape,LCD_DRIVER,139,116,112
+stale,LCD_CONTACT,66,58,32
+stale,LCD_DRIVER,139,123,117
+topology,LCD_CONTACT,66,58,58
+topology,LCD_DRIVER,139,123,118

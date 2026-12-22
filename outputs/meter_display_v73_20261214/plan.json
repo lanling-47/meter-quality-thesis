@@ -1,0 +1,38 @@
+{
+  "source": "meter-reflow-forward-v7.3.0-20261214",
+  "seeds": [
+    17,
+    43,
+    101
+  ],
+  "common": [
+    "Symptom-guided evidential dual-task network",
+    "Deep-Trans-EDL",
+    "Deep-Trans-EDL + SSL",
+    "Deep-Trans-EDL + SSL + PLL",
+    "Deep-Trans-EDL + PLL"
+  ],
+  "architecture": "Revised 20261213 code, 6 process groups, 36 manufacturing fields plus CT max/mean derived from those fields, 12 observations",
+  "epochs": {
+    "deep": 36,
+    "shallow": 60,
+    "pretrain": 12
+  },
+  "batch_size": {
+    "deep": 512,
+    "shallow": 256
+  },
+  "lr": {
+    "deep": 0.0012,
+    "shallow": 0.001,
+    "pretrain": 0.0015
+  },
+  "optim": "AdamW wd=0.02, cosine to 0.0001. Pretrain wd=0.01, 15% mask, reconstruction MSE + 0.5 joint risk. KL fused/mfg=.15/.35, ramp 12 deep, 20 shallow.",
+  "pll": "train only, among non-single failures; union of first-test domains, [0,1,2,5],[3,5,6],[4,5,7]. momentum .85 after epoch 6; max .3 from epoch 7, 8 epoch ramp.",
+  "diagnosis": "eligible single simulated evidence only, inverse sqrt weights. Select per seed every 2 epochs, then configuration on 3-seed mean validation probabilities by 0.5*(top1+macro F1 8 classes), no guarantee on class hits.",
+  "risk": "all units, unit weights for continuous generation with no previous quota; risk measured on full split using X alone. Training prevalence reference and train-only standardized logistic regression per domain C=1.",
+  "calibration": "validation NLL temperature [0.2,5] after averaging 3 seeds; risk separate joint 8-way temperature, then marginalise",
+  "evaluation": "one frozen test replay, calibration error 10 equal-width bins, multiclass Brier summed, rank, per-class, paired batch bootstrap n=2000. Validation shared between model selection and calibration.",
+  "extra": "Paired old/new weight transfer both ways using native standardization and temperature. Never refit on target. No repeated selection based on hits.",
+  "focus": "Original five classifiers, no architecture changes. Primary display comparison for the previously reported Deep-Trans-EDL + SSL + PLL. Report validation-selected configurations separately. Class recall uses eight-way top 1."
+}

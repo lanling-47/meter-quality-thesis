@@ -1,0 +1,106 @@
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{tabularx}
+\usepackage{multido}
+\usepackage{fancyhdr}
+\usepackage{fontspec}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{hyperref}
+\usepackage{ulem}
+\usepackage{pdfpages}
+\usepackage[
+    % backend=biber,
+    style=gb7714-2015,
+    gbcitelocal=chinese,   % Uncomment if you want \citeauthor{} in "et al." format. GitHub PR (#324)
+    gbpub=false,         % Uncomment if you do NOT want '[S.l. : s.n.]' in reference entries, GitHub Issue (#47)
+    gbnamefmt=lowercase, % Uncomment if you do NOT want uppercase author names in reference entries, GitHub Issue (#23)
+]{biblatex}
+\DeclareSourcemap{
+  \maps[datatype=bibtex]{
+    % 1. 全局无差别删除编者
+    \map{
+      \step[fieldset=editor, null]
+    }
+    % 2. 拦截正式期刊：只要有 pages (页码)，就删 URL 和 urldate -> 渲染为 [J]
+    \map{
+      \pertype{article}
+      \step[fieldsource=pages, final] 
+      \step[fieldset=url, null]
+      \step[fieldset=urldate, null]
+    }
+    % 3. 拦截预印版 (特征1)：如果有 eprint 字段 (如 arXiv ID)，删 URL -> 拒绝 [J/OL]
+    \map{
+      \pertype{article}
+      \step[fieldsource=eprint, final]
+      \step[fieldset=url, null]
+      \step[fieldset=urldate, null]
+    }
+    % 4. 拦截预印版 (特征2)：如果期刊名包含预印平台字眼，删 URL -> 拒绝 [J/OL]
+    \map{
+      \pertype{article}
+      \step[fieldsource=journal, match=\regexp{arXiv|medRxiv|bioRxiv|Preprint|preprint}, final]
+      \step[fieldset=url, null]
+      \step[fieldset=urldate, null]
+    }
+    % 5. 针对会议论文隐藏 URL
+    \map{
+      \pertype{inproceedings}
+      \step[fieldset=url, null]
+    }
+    % 6. 收尾：仅放过 online 和“幸存”下来的网络首发 article 的 urldate
+    \map{
+      \pernottype{online}
+      \pernottype{article}
+      \step[fieldset=urldate, null]
+    }
+  }
+}
+
+\usepackage{siunitx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{color}
+\usepackage{chngcntr}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{etoolbox}
+\usepackage{xparse}
+\usepackage{bookmark}
+\usepackage{calc}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage[chapter]{algorithm}
+\usepackage{algorithmic}
+\usepackage{mathptmx} % Use times font in equation env (#426 #425)
+
+\usepackage{bm}
+% colorinlistoftodos: 让目录也是彩色的
+% textsize=tiny: 缩小注释字体以免占满页边距
+% disable: 隐藏所有Todo
+\usepackage[colorinlistoftodos, textsize=tiny, disable]{todonotes}
+% \usepackage[colorinlistoftodos, textsize=tiny]{todonotes}
+
+\usepackage{xstring}
+
+\newif\ifRasterizeForCheck
+\RasterizeForCheckfalse % 将 false 改为 true 时，自动寻找同名 PNG 替代 PDF 矢量图以屏蔽查重系统字符提取
+
+\let\OriginalIncludeGraphics\includegraphics
+\renewcommand{\includegraphics}[2][]{%
+    \ifRasterizeForCheck
+        \StrSubstitute{#2}{.pdf}{.png}[\ConvertedName]%
+        \IfFileExists{\ConvertedName}{%
+            \OriginalIncludeGraphics[#1]{\ConvertedName}%
+        }{%
+            \OriginalIncludeGraphics[#1]{#2}%
+        }%
+    \else
+        \OriginalIncludeGraphics[#1]{#2}%
+    \fi
+}

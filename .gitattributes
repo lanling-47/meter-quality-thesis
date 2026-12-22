@@ -1,0 +1,11 @@
+* -text -filter -diff -merge
+*.py diff=python
+*.md diff
+*.tex diff
+*.json diff
+*.csv diff
+*.js diff
+*.css diff
+*.html diff
+*.txt diff
+*.bib diff

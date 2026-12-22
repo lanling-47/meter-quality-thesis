@@ -1,0 +1,28 @@
+{
+  "tags": [
+    "fixed_avg",
+    "fixed_ds",
+    "sym_avg",
+    "sym_ds",
+    "direct",
+    "ssl",
+    "pll",
+    "exact"
+  ],
+  "seeds": [
+    17,
+    43,
+    101
+  ],
+  "protocol": "retrospective, train 10000 or 860 exact only, validation days 2 / 1 / 2 for choice / temperature / LAC, test once all fixed models; no model replacement. Exact-only: single configuration, 36 epochs, 64/case batch. All other neural cells 36 epochs 512, best checkpoint every two epochs. Mean uses unchanged total fusion concentration.",
+  "script": "4df28806f6e38c01b031f40ef00d0530c5f141fdeb7dcfce8653ef6f2bac4300",
+  "dataset": {
+    "production.csv": "a02330c371b3c891460f2a8f677c2520c1bceed4486b6454b5566dc48ecd603e",
+    "model_contract.json": "50100d7da1b048d8038cb0c9c589b644dd10ea0691672746ceb855ec15c6fb7e",
+    "effective_protocol.json": "dddb33fa3e21dd5c8d0a9ef8feca2cfc64b9da307f4b6abf2757fa293a355625",
+    "plan.json": "0f3474578ab77272f42714ba1d656e5353aaa4fe7ed9a1faff86fbe58ad43773",
+    "train_v7.py": "35f8c0d5a30e5af6c802b0edf473e3eb24f5f402d0d85c0f45a595af73b2e74e",
+    "deep_v7.py": "3127364e2bfce8335d9504f2e219d3c073439a5ce1f0065edad7a40fa2cf4a4e",
+    "evidence_v7.py": "94e6b9f69e2e5e12e7c084d66c93ad70a09e7d3a6af948ac0a8cb3fac52f2c3a"
+  }
+}

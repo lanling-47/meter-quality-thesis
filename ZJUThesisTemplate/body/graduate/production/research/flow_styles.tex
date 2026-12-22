@@ -1,0 +1,19 @@
+% Shared visual conventions for editable process diagrams.
+\definecolor{flowInk}{HTML}{18394C}
+\definecolor{flowBlue}{HTML}{346C9A}
+\definecolor{flowTeal}{HTML}{087D77}
+\definecolor{flowAmber}{HTML}{AC6026}
+\definecolor{flowLink}{HTML}{465E71}
+\tikzset{
+  traceflow/.style={x=1cm,y=1cm,font=\small,text=flowInk},
+  station/.style={line width=.65pt,rounded corners=2pt,align=center,
+        inner xsep=5pt,inner ysep=5pt,minimum height=1.30cm,
+        draw=flowBlue,fill=flowBlue!6},
+  compute/.style={station,draw=flowTeal,fill=flowTeal!6},
+  reviewstep/.style={station,draw=flowAmber,fill=flowAmber!6},
+  stored/.style={station,draw=flowLink,fill=flowLink!5},
+  flowline/.style={draw=flowLink,line width=.78pt,line join=round,>=stealth},
+  flowto/.style={flowline,->},
+  exchange/.style={flowline,<->},
+  flownote/.style={font=\footnotesize,inner sep=1.7pt,text=flowInk}
+}

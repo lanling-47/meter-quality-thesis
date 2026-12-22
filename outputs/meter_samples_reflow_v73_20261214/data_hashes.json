@@ -1,0 +1,11 @@
+{
+  "confirmation.csv": "68115a8188bcae502175bb7163f1608bae78dc3eea4df5968d3764975682cdad",
+  "diagnostic_checks.csv": "f72cb970fdf85c26a3a9a413a810693fb47d39eca8204b762ed2247aef5f9217",
+  "frames_audit_only.csv": "2a5f40e98f0baff3f6fb95a7ea483ca0a3425a6821ca86eebdc8d1252a2d77bd",
+  "latent_audit_only.csv": "a5c53bc030fb62c10f48174ad895c8bec379036dbdbd799f8103e89c2fea9e7d",
+  "oracle_audit_only.csv": "6a7ce8707c4409c8411284ba9c954463c67a5d53c3d9d4784a80ab9f6bdcd30d",
+  "production.csv": "a02330c371b3c891460f2a8f677c2520c1bceed4486b6454b5566dc48ecd603e",
+  "repair.csv": "3b877c8299040f949db181463e6d23cd29accdb3974bbea6fe56fb54ca2e4678",
+  "retests.csv": "6e224d518847c30039cffa998141fba3570f0ade26ad6a0b525d625a8609416c",
+  "source_mapping.csv": "a05a0b73b28fda7f2d90e8bfd75b7c945a1f992c31152aec1b977c80d17292b1"
+}

@@ -1,0 +1,11 @@
+-r meter-quality-system/requirements-remf-web.txt
+torch>=2.3
+numpy>=1.26
+pandas>=2.2
+scipy>=1.14
+scikit-learn>=1.5
+lightgbm>=4.4
+matplotlib>=3.8
+Pillow>=10
+joblib
+threadpoolctl

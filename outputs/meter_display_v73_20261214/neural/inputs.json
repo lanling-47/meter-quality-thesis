@@ -1,0 +1,347 @@
+{
+  "mfg": [
+    "reflow_point_1_feedback_reference",
+    "reflow_point_1_trailing_std",
+    "reflow_point_1_trailing_slope_per_s",
+    "reflow_point_2_feedback_reference",
+    "reflow_point_2_trailing_std",
+    "reflow_point_2_trailing_slope_per_s",
+    "reflow_point_3_feedback_reference",
+    "reflow_point_3_trailing_std",
+    "reflow_point_3_trailing_slope_per_s",
+    "reflow_point_4_feedback_reference",
+    "reflow_point_4_trailing_std",
+    "reflow_point_4_trailing_slope_per_s",
+    "conveyor_scenario_cm_min",
+    "placement_offset_sim_mm",
+    "ct_up_005_ratio_sim_pct",
+    "ct_up_005_phase_sim_arcmin",
+    "ct_up_020_ratio_sim_pct",
+    "ct_up_020_phase_sim_arcmin",
+    "ct_up_100_ratio_sim_pct",
+    "ct_up_100_phase_sim_arcmin",
+    "ct_down_005_ratio_sim_pct",
+    "ct_down_005_phase_sim_arcmin",
+    "ct_down_020_ratio_sim_pct",
+    "ct_down_020_phase_sim_arcmin",
+    "ct_down_100_ratio_sim_pct",
+    "ct_down_100_phase_sim_arcmin",
+    "gain_compensation_increment_sim_pct",
+    "phase_compensation_increment_sim_arcmin",
+    "reference_ct_ratio_pct",
+    "reference_ct_phase_arcmin",
+    "cleaning_ionic_measurement_sim_ug_cm2",
+    "aoi_wetting_fraction_sim",
+    "solder_paste_lot_activity_proxy",
+    "power_incoming_lot_margin_proxy",
+    "rs485_incoming_lot_margin_proxy",
+    "lcd_incoming_lot_margin_proxy"
+  ],
+  "obs": [
+    "error_Imin_1.0_pct",
+    "error_Imin_0.5L_pct",
+    "error_Itr_1.0_pct",
+    "error_Itr_0.5L_pct",
+    "error_10Itr_1.0_pct",
+    "error_10Itr_0.5L_pct",
+    "error_Imax_half_1.0_pct",
+    "error_Imax_half_0.5L_pct",
+    "error_Imax_1.0_pct",
+    "error_Imax_0.5L_pct",
+    "comm_failures",
+    "lcd_missing_segments"
+  ],
+  "causes": [
+    "CT_CALIBRATION",
+    "SAMPLING_SOLDER",
+    "PCB_RESIDUE",
+    "RS485_JOINT",
+    "LCD_CONTACT",
+    "POWER_SUPPLY",
+    "RS485_DEVICE",
+    "LCD_DRIVER"
+  ],
+  "group_names": {
+    "thermal": [
+      "reflow_point_1_feedback_reference",
+      "reflow_point_1_trailing_std",
+      "reflow_point_1_trailing_slope_per_s",
+      "reflow_point_2_feedback_reference",
+      "reflow_point_2_trailing_std",
+      "reflow_point_2_trailing_slope_per_s",
+      "reflow_point_3_feedback_reference",
+      "reflow_point_3_trailing_std",
+      "reflow_point_3_trailing_slope_per_s",
+      "reflow_point_4_feedback_reference",
+      "reflow_point_4_trailing_std",
+      "reflow_point_4_trailing_slope_per_s",
+      "conveyor_scenario_cm_min",
+      "solder_paste_lot_activity_proxy"
+    ],
+    "ct": [
+      "ct_up_005_ratio_sim_pct",
+      "ct_up_005_phase_sim_arcmin",
+      "ct_up_020_ratio_sim_pct",
+      "ct_up_020_phase_sim_arcmin",
+      "ct_up_100_ratio_sim_pct",
+      "ct_up_100_phase_sim_arcmin",
+      "ct_down_005_ratio_sim_pct",
+      "ct_down_005_phase_sim_arcmin",
+      "ct_down_020_ratio_sim_pct",
+      "ct_down_020_phase_sim_arcmin",
+      "ct_down_100_ratio_sim_pct",
+      "ct_down_100_phase_sim_arcmin",
+      "amp_max",
+      "amp_mean"
+    ],
+    "calibration": [
+      "gain_compensation_increment_sim_pct",
+      "phase_compensation_increment_sim_arcmin",
+      "reference_ct_ratio_pct",
+      "reference_ct_phase_arcmin"
+    ],
+    "cleanliness": [
+      "cleaning_ionic_measurement_sim_ug_cm2"
+    ],
+    "assembly": [
+      "placement_offset_sim_mm",
+      "aoi_wetting_fraction_sim"
+    ],
+    "incoming": [
+      "power_incoming_lot_margin_proxy",
+      "rs485_incoming_lot_margin_proxy",
+      "lcd_incoming_lot_margin_proxy"
+    ]
+  },
+  "groups": {
+    "thermal": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      32
+    ],
+    "ct": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      36,
+      37
+    ],
+    "calibration": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "cleanliness": [
+      30
+    ],
+    "assembly": [
+      13,
+      31
+    ],
+    "incoming": [
+      33,
+      34,
+      35
+    ]
+  },
+  "hashes": {
+    "production.csv": "a02330c371b3c891460f2a8f677c2520c1bceed4486b6454b5566dc48ecd603e",
+    "model_contract.json": "50100d7da1b048d8038cb0c9c589b644dd10ea0691672746ceb855ec15c6fb7e",
+    "effective_protocol.json": "dddb33fa3e21dd5c8d0a9ef8feca2cfc64b9da307f4b6abf2757fa293a355625",
+    "plan.json": "0f3474578ab77272f42714ba1d656e5353aaa4fe7ed9a1faff86fbe58ad43773",
+    "train_v7.py": "35f8c0d5a30e5af6c802b0edf473e3eb24f5f402d0d85c0f45a595af73b2e74e",
+    "deep_v7.py": "3127364e2bfce8335d9504f2e219d3c073439a5ce1f0065edad7a40fa2cf4a4e",
+    "evidence_v7.py": "94e6b9f69e2e5e12e7c084d66c93ad70a09e7d3a6af948ac0a8cb3fac52f2c3a"
+  },
+  "scalers": {
+    "x": [
+      [
+        148.88859,
+        0.2246962002882899,
+        -5.440494552547861e-05,
+        169.4825,
+        0.09865758763253585,
+        2.730193441995258e-05,
+        238.2471,
+        0.09733461691149027,
+        2.1134829141621868e-05,
+        43.643539999999994,
+        0.12315912288038659,
+        0.0001162586275061384,
+        100.0,
+        -0.0003287000000000001,
+        -0.01813298,
+        6.827642,
+        -0.01932883,
+        5.696789999999999,
+        -0.03477589,
+        2.704858,
+        -0.020709340000000003,
+        6.323398999999999,
+        -0.03341694,
+        5.106367999999999,
+        -0.0365298,
+        2.5291219999999996,
+        0.0039791800000000006,
+        -0.07010699999999999,
+        -0.028546,
+        2.6332,
+        0.15605600000000003,
+        0.9361799999999999,
+        0.7960006,
+        0.7752036,
+        0.7719509000000001,
+        0.8039116,
+        0.24920401539724543,
+        0.10364428388560616
+      ],
+      [
+        1.0584142912394945,
+        0.13790546608457868,
+        0.008590944470396725,
+        0.4755898968649351,
+        0.04823059612454344,
+        0.0029258995567341627,
+        0.7682744236273918,
+        0.06292985615062317,
+        0.004676296761089412,
+        2.7220228265758535,
+        0.14458574697774187,
+        0.009214929632395515,
+        1.0,
+        0.014175593684569264,
+        0.11139772689027187,
+        1.3255053677130093,
+        0.11167994127788168,
+        1.3341392340756641,
+        0.116604105852701,
+        1.378390829857773,
+        0.10894477382033706,
+        1.2670410635804192,
+        0.11136512858626976,
+        1.2732014956698723,
+        0.11502664371335887,
+        1.2025181283939133,
+        0.12456064450912094,
+        1.4089887858144932,
+        0.0320755963935201,
+        0.7229783952511998,
+        0.08370995677934615,
+        0.045188799497220544,
+        0.07499390775016328,
+        0.13171878054036182,
+        0.12060814603164248,
+        0.11514301014581822,
+        0.08481014308704234,
+        0.044471401993477246
+      ]
+    ],
+    "o": [
+      [
+        -0.18434094790000002,
+        -0.5158020432,
+        -0.10831609699999999,
+        -0.3477807482,
+        -0.06062494660000001,
+        -0.0491677763,
+        -0.0802349945,
+        -0.0723212508,
+        -0.10916201839999999,
+        -0.10727447899999999,
+        4.9791,
+        0.5482
+      ],
+      [
+        0.7558862148549065,
+        0.7693180403760863,
+        0.5910376547059257,
+        0.609093663422368,
+        0.4077289483452596,
+        0.43224766674379156,
+        0.41060303987527086,
+        0.43807026951053357,
+        0.4313625264763524,
+        0.4598664731026961,
+        15.639624777787988,
+        3.2969799453439204
+      ]
+    ]
+  },
+  "train_counts": [
+    108,
+    35,
+    232,
+    84,
+    94,
+    13,
+    156,
+    138
+  ],
+  "risk_counts": [
+    7338,
+    918,
+    963,
+    138,
+    493,
+    57,
+    73,
+    20
+  ],
+  "partial_count": 1802,
+  "versions": {
+    "torch": "2.13.0+cpu",
+    "numpy": "2.2.0",
+    "pandas": "2.3.3"
+  },
+  "seeds": [
+    17,
+    43,
+    101
+  ],
+  "names": {
+    "sg": "SG-EDL-DualNet",
+    "base": "Deep-Trans-EDL",
+    "ssl": "Deep-Trans-EDL + SSL",
+    "full": "Deep-Trans-EDL + SSL + PLL",
+    "pll": "Deep-Trans-EDL + PLL"
+  },
+  "domain_mask": [
+    [
+      0,
+      1,
+      2,
+      5
+    ],
+    [
+      3,
+      5,
+      6
+    ],
+    [
+      4,
+      5,
+      7
+    ]
+  ]
+}

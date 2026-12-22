@@ -1,0 +1,420 @@
+{
+  "passed": true,
+  "smoke": false,
+  "version": "meter-reflow-forward-v7.3.0-20261214",
+  "generation_flow": {
+    "generator_sha256": "6881d49fa3472eb6d30090a6ab9e84c4473a7ea1b8890fbf96272ccb8b1d6986",
+    "communication_sha256": "ee3f729d861a5acde9e724ddf5fa3e2a350e937643c0f9516da14f3fa9352222",
+    "display_sha256": "f9b7e1e73634cfcf30f351f3cabcea3e0ba937757a3a41c314058feb6381167c",
+    "proposal_parameters": [
+      "rng",
+      "b",
+      "feedback",
+      "reference",
+      "g",
+      "protocol"
+    ],
+    "proposal_line": 265,
+    "evidence_line": 277,
+    "no_external_table_or_prediction_calls_detected": true
+  },
+  "hashes": {
+    "csv_checked": 9,
+    "frozen_files_checked": 12,
+    "additional_fingerprints": {
+      "effective_protocol.json": "dddb33fa3e21dd5c8d0a9ef8feca2cfc64b9da307f4b6abf2757fa293a355625",
+      "summary.json": "4139067ce095ddca82ffbf77a4abc02bcf1ef5dafc015a9bc328ba512f9aaed2",
+      "model_contract.json": "50100d7da1b048d8038cb0c9c589b644dd10ea0691672746ceb855ec15c6fb7e",
+      "data_hashes.json": "1d15ae6b701413b96da128d96a4dcefacd68b265b51cdacfaacf19bd01c548b7"
+    }
+  },
+  "proposals": {
+    "n": 15000,
+    "declared_rejections": 0,
+    "contiguous_ids": true,
+    "product_link_measured": false
+  },
+  "whitelists": {
+    "manufacturing": 36,
+    "observation": 12,
+    "optional_only": 0,
+    "train_constants": [
+      "conveyor_scenario_cm_min"
+    ]
+  },
+  "feedback": {
+    "candidate_windows": 1469,
+    "candidate_distinct_rows": 146900,
+    "selected_windows": 750,
+    "checked_matches": 60000,
+    "checked_aoi_prefixes": 750,
+    "lag_range_seconds": [
+      2.0,
+      16.399999999999977
+    ],
+    "max_feedback_recalculation_error": 6.248907641337453e-15
+  },
+  "frames": {
+    "rows": 15000,
+    "checked_frame_count": 3000000,
+    "total_first_test_losses": 72132
+  },
+  "evidence": {
+    "diagnostic_checks": 31656,
+    "repair_actions": 6087,
+    "pre_repeats": 7914,
+    "post_repeats": 18261,
+    "supported_single": 1246,
+    "incompatible_recoveries": 3,
+    "confirmed_by_enterprise": 0,
+    "action_outcomes_checked": 6087,
+    "retest_orders_checked": 26175,
+    "statuses": {
+      "改善待确认": 2016,
+      "单因证据支持": 1246,
+      "未确认": 535,
+      "多因素证据支持": 160
+    }
+  },
+  "display": {
+    "positions": "D1-a to D6-g",
+    "input": "count only",
+    "checked_first_bits": 630000,
+    "checked_retest_bits": 1099350,
+    "missing_first": 9023,
+    "missing_retest": 35882,
+    "missing_first_per_position": [
+      203,
+      208,
+      218,
+      222,
+      229,
+      221,
+      194,
+      216,
+      224,
+      227,
+      237,
+      234,
+      238,
+      225,
+      207,
+      195,
+      218,
+      206,
+      203,
+      219,
+      209,
+      203,
+      206,
+      214,
+      215,
+      205,
+      226,
+      208,
+      196,
+      208,
+      203,
+      217,
+      208,
+      210,
+      200,
+      217,
+      215,
+      229,
+      215,
+      232,
+      222,
+      221
+    ],
+    "initial_count_histogram": {
+      "0": 13964,
+      "1": 180,
+      "2": 98,
+      "3": 75,
+      "4": 63,
+      "5": 70,
+      "6": 164,
+      "7": 102,
+      "8": 25,
+      "9": 13,
+      "10": 22,
+      "11": 14,
+      "12": 18,
+      "13": 15,
+      "14": 8,
+      "15": 8,
+      "16": 6,
+      "17": 9,
+      "18": 7,
+      "19": 2,
+      "20": 6,
+      "21": 7,
+      "22": 7,
+      "23": 5,
+      "24": 8,
+      "25": 7,
+      "26": 2,
+      "27": 6,
+      "28": 2,
+      "29": 9,
+      "30": 2,
+      "31": 4,
+      "32": 6,
+      "33": 4,
+      "34": 9,
+      "35": 2,
+      "36": 4,
+      "37": 2,
+      "38": 4,
+      "39": 6,
+      "40": 4,
+      "41": 9,
+      "42": 22
+    }
+  },
+  "paired": {
+    "reference": "meter_samples_reflow_v72_20261214",
+    "paired_units": 15000,
+    "source_and_timing_aligned": true,
+    "changed_manufacturing_counts": {
+      "reflow_point_1_feedback_reference": 0,
+      "reflow_point_1_trailing_std": 0,
+      "reflow_point_1_trailing_slope_per_s": 0,
+      "reflow_point_2_feedback_reference": 0,
+      "reflow_point_2_trailing_std": 0,
+      "reflow_point_2_trailing_slope_per_s": 0,
+      "reflow_point_3_feedback_reference": 0,
+      "reflow_point_3_trailing_std": 0,
+      "reflow_point_3_trailing_slope_per_s": 0,
+      "reflow_point_4_feedback_reference": 0,
+      "reflow_point_4_trailing_std": 0,
+      "reflow_point_4_trailing_slope_per_s": 0,
+      "conveyor_scenario_cm_min": 0,
+      "placement_offset_sim_mm": 0,
+      "ct_up_005_ratio_sim_pct": 0,
+      "ct_up_005_phase_sim_arcmin": 0,
+      "ct_up_020_ratio_sim_pct": 0,
+      "ct_up_020_phase_sim_arcmin": 0,
+      "ct_up_100_ratio_sim_pct": 0,
+      "ct_up_100_phase_sim_arcmin": 0,
+      "ct_down_005_ratio_sim_pct": 0,
+      "ct_down_005_phase_sim_arcmin": 0,
+      "ct_down_020_ratio_sim_pct": 0,
+      "ct_down_020_phase_sim_arcmin": 0,
+      "ct_down_100_ratio_sim_pct": 0,
+      "ct_down_100_phase_sim_arcmin": 0,
+      "gain_compensation_increment_sim_pct": 0,
+      "phase_compensation_increment_sim_arcmin": 0,
+      "reference_ct_ratio_pct": 0,
+      "reference_ct_phase_arcmin": 0,
+      "cleaning_ionic_measurement_sim_ug_cm2": 0,
+      "aoi_wetting_fraction_sim": 0,
+      "solder_paste_lot_activity_proxy": 0,
+      "power_incoming_lot_margin_proxy": 0,
+      "rs485_incoming_lot_margin_proxy": 0,
+      "lcd_incoming_lot_margin_proxy": 0
+    },
+    "unchanged_manufacturing_fields": 36,
+    "unchanged_nondisplay_latent_fields": [
+      "contact_memory",
+      "joint_stress",
+      "device_reserve",
+      "rs_lot_reserve",
+      "paste_stress",
+      "thermal_deviation_proxy",
+      "local_residue_proxy",
+      "local_susceptibility",
+      "local_offset_sim_mm",
+      "latent_CT_CALIBRATION",
+      "latent_SAMPLING_SOLDER",
+      "latent_PCB_RESIDUE",
+      "latent_RS485_JOINT",
+      "latent_POWER_SUPPLY",
+      "latent_RS485_DEVICE",
+      "excursion_CT_CALIBRATION",
+      "excursion_SAMPLING_SOLDER",
+      "excursion_PCB_RESIDUE",
+      "excursion_POWER_SUPPLY"
+    ],
+    "unchanged_communication_frames": 3000000,
+    "changed_nondisplay_counts": {
+      "error_Imin_1.0_pct": 0,
+      "error_Imin_0.5L_pct": 0,
+      "error_Itr_1.0_pct": 0,
+      "error_Itr_0.5L_pct": 0,
+      "error_10Itr_1.0_pct": 0,
+      "error_10Itr_0.5L_pct": 0,
+      "error_Imax_half_1.0_pct": 0,
+      "error_Imax_half_0.5L_pct": 0,
+      "error_Imax_1.0_pct": 0,
+      "error_Imax_0.5L_pct": 0,
+      "comm_failures": 0,
+      "y_metering_fail": 0,
+      "y_communication_fail": 0
+    },
+    "nondisplay_unchanged": true,
+    "changed_display_and_evidence_counts": {
+      "lcd_missing_segments": 1920,
+      "lcd_missing_positions": 1932,
+      "y_display_fail": 1793,
+      "y_any_fail": 1334,
+      "confirmed_cause_code": 723,
+      "confirmation_status": 1662,
+      "eligible_single_cause_label": 635
+    },
+    "initial_display_changed_units": 1932,
+    "display_transitions_0_to_1": 896,
+    "display_transitions_1_to_0": 897,
+    "display_transitions_1_to_1": 140,
+    "paired_single_unchanged_cause": 826,
+    "paired_single_changed_cause": 6,
+    "paired_single_changed_cause_with_no_initial_display_failure": 0,
+    "evidence_change_note": "Post-test evidence may change even with identical first tests because display is also reevaluated during repair."
+  },
+  "splits": {
+    "train": {
+      "total": 10000,
+      "batches": 500,
+      "dates": 23,
+      "first_date": "2026-10-19",
+      "last_date": "2026-11-26",
+      "background_meters": 19,
+      "ct_sources": 6,
+      "events": {
+        "y_any_fail": 2662,
+        "y_metering_fail": 1133,
+        "y_communication_fail": 1194,
+        "y_display_fail": 643
+      },
+      "single": 860,
+      "single_batches": 382,
+      "partial": 1802,
+      "support": {
+        "CT_CALIBRATION": 108,
+        "SAMPLING_SOLDER": 35,
+        "PCB_RESIDUE": 232,
+        "RS485_JOINT": 84,
+        "LCD_CONTACT": 94,
+        "POWER_SUPPLY": 13,
+        "RS485_DEVICE": 156,
+        "LCD_DRIVER": 138
+      }
+    },
+    "validation": {
+      "total": 2500,
+      "batches": 125,
+      "dates": 5,
+      "first_date": "2026-11-27",
+      "last_date": "2026-12-01",
+      "background_meters": 5,
+      "ct_sources": 2,
+      "events": {
+        "y_any_fail": 633,
+        "y_metering_fail": 287,
+        "y_communication_fail": 244,
+        "y_display_fail": 187
+      },
+      "single": 197,
+      "single_batches": 100,
+      "partial": 436,
+      "support": {
+        "CT_CALIBRATION": 34,
+        "SAMPLING_SOLDER": 7,
+        "PCB_RESIDUE": 58,
+        "RS485_JOINT": 14,
+        "LCD_CONTACT": 23,
+        "POWER_SUPPLY": 2,
+        "RS485_DEVICE": 24,
+        "LCD_DRIVER": 35
+      }
+    },
+    "test": {
+      "total": 2500,
+      "batches": 125,
+      "dates": 6,
+      "first_date": "2026-12-02",
+      "last_date": "2026-12-11",
+      "background_meters": 5,
+      "ct_sources": 2,
+      "events": {
+        "y_any_fail": 662,
+        "y_metering_fail": 271,
+        "y_communication_fail": 293,
+        "y_display_fail": 206
+      },
+      "single": 189,
+      "single_batches": 90,
+      "partial": 473,
+      "support": {
+        "CT_CALIBRATION": 22,
+        "SAMPLING_SOLDER": 6,
+        "PCB_RESIDUE": 46,
+        "RS485_JOINT": 19,
+        "LCD_CONTACT": 18,
+        "POWER_SUPPLY": 1,
+        "RS485_DEVICE": 42,
+        "LCD_DRIVER": 35
+      }
+    }
+  },
+  "counterfactual_audit": {
+    "explanation": "对首检同轮理想单项干预集合，仅核对模拟维修证据是否也在集合内。无充分项不等于标注错误，理想干预不用于模型。",
+    "total": {
+      "same_unique": 1109,
+      "included_multiple": 130,
+      "no_sufficient": 2,
+      "different_nonempty": 5
+    },
+    "by_class": {
+      "CT_CALIBRATION": {
+        "same_unique": 157,
+        "included_multiple": 5,
+        "no_sufficient": 0,
+        "different_nonempty": 2
+      },
+      "SAMPLING_SOLDER": {
+        "same_unique": 41,
+        "included_multiple": 7,
+        "no_sufficient": 0,
+        "different_nonempty": 0
+      },
+      "PCB_RESIDUE": {
+        "same_unique": 271,
+        "included_multiple": 63,
+        "no_sufficient": 1,
+        "different_nonempty": 1
+      },
+      "RS485_JOINT": {
+        "same_unique": 117,
+        "included_multiple": 0,
+        "no_sufficient": 0,
+        "different_nonempty": 0
+      },
+      "LCD_CONTACT": {
+        "same_unique": 110,
+        "included_multiple": 25,
+        "no_sufficient": 0,
+        "different_nonempty": 0
+      },
+      "POWER_SUPPLY": {
+        "same_unique": 10,
+        "included_multiple": 6,
+        "no_sufficient": 0,
+        "different_nonempty": 0
+      },
+      "RS485_DEVICE": {
+        "same_unique": 214,
+        "included_multiple": 5,
+        "no_sufficient": 1,
+        "different_nonempty": 2
+      },
+      "LCD_DRIVER": {
+        "same_unique": 189,
+        "included_multiple": 19,
+        "no_sufficient": 0,
+        "different_nonempty": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "diag": 189,
+  "risk": 2500,
+  "version": "Meter-v7.3-20261214",
+  "max_diag": 2.6009391584924657e-07,
+  "max_tree": 4.983791157542328e-13,
+  "max_risk": 1.1632538832184736e-07,
+  "first": 162,
+  "first_two": 188,
+  "tree": 149,
+  "disagree": 39,
+  "primary_only": 25,
+  "tree_only": 12,
+  "matches": {
+    "match": 189,
+    "tree_match": 189,
+    "order_match": 189,
+    "match_0.9": 189,
+    "hit_0.9": 165,
+    "size_0.9": 192,
+    "match_0.95": 189,
+    "hit_0.95": 180,
+    "size_0.95": 236,
+    "match_0.98": 189,
+    "hit_0.98": 181,
+    "size_0.98": 245
+  }
+}

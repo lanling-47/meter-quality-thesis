@@ -1,0 +1,34 @@
+\clearpage
+\chapternonum{主要符号及缩略词对照表}
+\begin{center}\small
+\begin{tabularx}{.97\linewidth}{p{3.3cm}X}\toprule
+符号或缩略词 & 本文含义\\\midrule
+$\mathcal{U},\mathcal{B},\mathcal{L},\mathcal{S}$ & 产品、生产批、来料批和工位的节点集合\\
+$X_u,\ O_u,\ E_u$ & 产品$u$的检前制造快照、首次检测观测和事后核验证据\\
+$J_u,\ C_u,\ r_i$ & 三个检测域的联合结局、证据支持的单一原因及病例$i$中该原因的排名\\
+$S_i,\ q_{ic},\ \pi_c$ & 工单$i$的候选集、原因$c$的软标签权重与训练单因类别频率\\
+$\boldsymbol{\alpha}^{(m)}$ & 视角$m$对应的狄利克雷分布参数\\
+$b_c^{(m)},\ u^{(m)}$ & 视角$m$分配给原因$c$的信任质量与该视角的不确定度\\
+$\kappa,\ T$ & 两个视角的证据冲突度与概率温度缩放参数\\
+$\eta_{W,j},\,A_W$ & 字段$j$的批内离差占比及按同批正负样本对计算的排序曲线下面积\\
+$k_b,\,m_b,\,n_b$ & 第$b$批的复核名额、目标异常数与产品总数\\
+$R,\,C$ & 显示器件在指定接线配置下的公共线数与段线数\\
+$\hat q$ & 由验证集的确认原因得分确定的非符合性阈值\\\midrule
+MES & 制造执行系统（Manufacturing Execution System）\\
+CT & 电流互感器（Current Transformer）\\
+AOI & 自动光学检测（Automated Optical Inspection）\\
+LCD & 液晶显示器（Liquid Crystal Display）\\
+Transformer & 基于自注意力的编码结构，用于六组制造信息之间的交互\\
+SSL & 自监督学习（Self-Supervised Learning），用于制造字段重构\\
+PLL & 偏标签学习（Partial-Label Learning），在工单候选范围内更新软目标\\
+MLP & 多层感知机（Multilayer Perceptron）\\
+EDL & 证据深度学习（Evidential Deep Learning）\\
+LightGBM & 轻量级梯度提升机（Light Gradient Boosting Machine）\\
+D-S & Dempster--Shafer证据合成规则\\
+LAC & 低歧义集合分类（Least Ambiguous set-valued Classifier），本文按候选得分阈值构造清单\\
+AUC & 受试者工作特征曲线下面积，评价风险分数的排序能力\\
+ECE & 期望校准误差，比较分箱内平均置信度与命中率\\
+NLL & 负对数似然，按证据支持类别的预测概率计算\\
+宏平均F1 & 各原因类别F1分数的等权平均\\\bottomrule
+\end{tabularx}
+\end{center}

@@ -1,0 +1,21 @@
+{
+  "seed": 20261215,
+  "repetitions": 200,
+  "tail_quantiles": [0.05, 0.95],
+  "min_product_pairs": 20,
+  "delta_winsor": [0.05, 0.95],
+  "state_order": ["随机波动", "测量条件偏移", "产品稳定差异", "产品侧异常"],
+  "background": [0.8, 0.08, 0.1, 0.02],
+  "tail_scenarios": {
+    "S0_无关联": [0.8, 0.08, 0.1, 0.02],
+    "S1_波动主导": [0.7, 0.1, 0.15, 0.05],
+    "S2_测量主导": [0.15, 0.65, 0.15, 0.05],
+    "S3_产品压力测试": [0.15, 0.15, 0.35, 0.35]
+  },
+  "assumed": {
+    "identity_available": 0.95, "conditions_available": 0.90,
+    "repeat_available": 0.85, "cross_check_available": 0.80,
+    "inspection_available": 0.75, "action_recorded": 0.80,
+    "post_available": 0.90, "post_recovery": 0.80
+  }
+}

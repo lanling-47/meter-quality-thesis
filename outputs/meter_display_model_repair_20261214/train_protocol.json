@@ -1,0 +1,78 @@
+{
+  "source": {
+    "production.csv": "a02330c371b3c891460f2a8f677c2520c1bceed4486b6454b5566dc48ecd603e",
+    "model_contract.json": "50100d7da1b048d8038cb0c9c589b644dd10ea0691672746ceb855ec15c6fb7e",
+    "effective_protocol.json": "dddb33fa3e21dd5c8d0a9ef8feca2cfc64b9da307f4b6abf2757fa293a355625",
+    "plan.json": "0f3474578ab77272f42714ba1d656e5353aaa4fe7ed9a1faff86fbe58ad43773",
+    "train_v7.py": "35f8c0d5a30e5af6c802b0edf473e3eb24f5f402d0d85c0f45a595af73b2e74e",
+    "deep_v7.py": "3127364e2bfce8335d9504f2e219d3c073439a5ce1f0065edad7a40fa2cf4a4e",
+    "evidence_v7.py": "94e6b9f69e2e5e12e7c084d66c93ad70a09e7d3a6af948ac0a8cb3fac52f2c3a"
+  },
+  "scalers": "b6a33fae27ed42693af73d8e8a48218e0cd6c9419bbaea25b0524d1137489858",
+  "script": "c64dd5d7bd5cf89ad6b2d1ff7a87a1259168c588333dccf1d597b3ba4d928a29",
+  "metrics": "58cf1c0d2922fa7bd28c9ba806a88b8fde320900570df87ef46d16ba3109a6c1",
+  "runtime": {
+    "torch": "2.3.1+cpu",
+    "numpy": "1.26.4",
+    "sklearn": "1.10.0",
+    "pandas": "2.2.3"
+  },
+  "original_runtime": {
+    "torch": "2.13.0+cpu",
+    "numpy": "2.2.0",
+    "pandas": "2.3.3"
+  },
+  "training": {
+    "source": "meter-reflow-forward-v7.3.0-20261214",
+    "seeds": [
+      17,
+      43,
+      101
+    ],
+    "common": [
+      "Symptom-guided evidential dual-task network",
+      "Deep-Trans-EDL",
+      "Deep-Trans-EDL + SSL",
+      "Deep-Trans-EDL + SSL + PLL",
+      "Deep-Trans-EDL + PLL"
+    ],
+    "architecture": "Revised 20261213 code, 6 process groups, 36 manufacturing fields plus CT max/mean derived from those fields, 12 observations",
+    "epochs": {
+      "deep": 36,
+      "shallow": 60,
+      "pretrain": 12
+    },
+    "batch_size": {
+      "deep": 512,
+      "shallow": 256
+    },
+    "lr": {
+      "deep": 0.0012,
+      "shallow": 0.001,
+      "pretrain": 0.0015
+    },
+    "optim": "AdamW wd=0.02, cosine to 0.0001. Pretrain wd=0.01, 15% mask, reconstruction MSE + 0.5 joint risk. KL fused/mfg=.15/.35, ramp 12 deep, 20 shallow.",
+    "pll": "train only, among non-single failures; union of first-test domains, [0,1,2,5],[3,5,6],[4,5,7]. momentum .85 after epoch 6; max .3 from epoch 7, 8 epoch ramp.",
+    "diagnosis": "eligible single simulated evidence only, inverse sqrt weights. Select per seed every 2 epochs, then configuration on 3-seed mean validation probabilities by 0.5*(top1+macro F1 8 classes), no guarantee on class hits.",
+    "risk": "all units, unit weights for continuous generation with no previous quota; risk measured on full split using X alone. Training prevalence reference and train-only standardized logistic regression per domain C=1.",
+    "calibration": "validation NLL temperature [0.2,5] after averaging 3 seeds; risk separate joint 8-way temperature, then marginalise",
+    "evaluation": "one frozen test replay, calibration error 10 equal-width bins, multiclass Brier summed, rank, per-class, paired batch bootstrap n=2000. Validation shared between model selection and calibration.",
+    "extra": "Paired old/new weight transfer both ways using native standardization and temperature. Never refit on target. No repeated selection based on hits.",
+    "focus": "Original five classifiers, no architecture changes. Primary display comparison for the previously reported Deep-Trans-EDL + SSL + PLL. Report validation-selected configurations separately. Class recall uses eight-way top 1."
+  },
+  "actual_variants": [
+    "ssl",
+    "full",
+    "debias"
+  ],
+  "pretraining": "All three use original masked pretraining",
+  "normalization": "Column scaling on train, no LayerNorm before GLU, retain output LayerNorm",
+  "pll": {
+    "ssl": "none",
+    "full": "original",
+    "debias": "original with masked posterior / train prior^0.3 on update"
+  },
+  "selection": "Per seed every 2 epochs by validation 0.5*(accuracy+macro F1). No test in fitting.",
+  "downstream": "Train-only conditional logistic heads for display and communication. Compare on validation and lock before replay.",
+  "scope": "Internal development with known historical test results. No changes to generated units or labels."
+}

@@ -1,0 +1,36 @@
+{
+ "seed": 15122026, "replicates": 2000, "cut": "2025-08-26", "min_history": 15,
+ "presets": {
+   "pooled":[0,1,0],
+   "type":[0,5,0],
+   "local":[0.08,4,0],
+   "local_shrink":[0.06,3,0.4],
+   "near_level":[0.04,3,1]
+ },
+ "scenarios": {
+    "N_null":[0.02,0.05,0.04],
+    "M_measurement":[0.05,0.50,0.20],
+    "P_product":[0.35,0.10,0.12],
+    "C_mixed":[0.25,0.30,0.25]
+ },
+ "background":[0.02,0.05,0.04],
+ "baseline":{
+    "persist_product":0.80,"persist_environment":0.25,"persist_contact":0.40,
+    "sensitivity":0.82,"specificity":0.94,"ambiguous":0.10,
+    "identity":0.95,"conditions":0.90,"retest":0.85,"cross":0.80,
+    "inspection":0.75,"record":0.80,"after":0.90,"followup":0.70,
+    "strong":0.50,"partial":0.30,"relapse":0.15,"noise":1.0,"missing_risk":0.0
+ },
+ "stress":{
+    "default":{},
+    "equal":{"persist_product":0.5,"persist_environment":0.5,"persist_contact":0.5},
+    "reverse":{"persist_product":0.2,"persist_environment":0.8,"persist_contact":0.6},
+    "weak_test":{"sensitivity":0.55,"specificity":0.80,"ambiguous":0.25},
+    "strong_test":{"sensitivity":0.95,"specificity":0.99,"ambiguous":0.03},
+    "low_return":{"cross":0.35,"inspection":0.5},
+    "selective_loss":{"missing_risk":0.55},
+    "high_noise":{"noise":2},
+    "weak_response":{"strong":0.25,"partial":0.25,"relapse":0.40},
+    "stable_response":{"strong":0.80,"partial":0.15,"relapse":0.05}
+ }
+}

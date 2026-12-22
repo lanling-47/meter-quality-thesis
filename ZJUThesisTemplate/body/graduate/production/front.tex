@@ -1,0 +1,28 @@
+\pagenumbering{Roman}\pagestyle{previous}\setcounter{page}{1}
+\chapternonum{摘要}
+机电产品出厂检测产线面临同一核心科学问题：在记录粒度不齐、观测时点受限且事后维修真值不完备的条件下，如何依托可核验单台信息链利用跨工序/跨工位条件耦合排序异常线索，并在有限复核资源下界定统计线索向工程结案转化的证据边界。本文围绕单相电表与博世电锤两类互补案例，研究单台质量追溯、条件异常分析与原型实现。
+
+本文以事件发生与记录可读双时点约束构建统一单台信息链，隔离决策上下文与事后证据：电表侧区分回流焊设备反馈与测试板焊点实测、检验过板匹配偏差，以复现、检查与孤立干预核验单因病例；电锤侧按序列号隔离首检与后测并审计多型号量程。针对跨环节耦合构建条件注意力模型：电表检后以症状查询分组制造表示并与首检证据融合，再以随接线更新的参数重排显示两类概率，检验重构与偏标签边界；检前结合互感器物理推导预测联合结局，以同批排序和精确超几何卷积拆解批次分配与批内选表；电锤无真值场景以机理软先验注意力遮蔽重建目标工位分位数，并结合历史后测与选择性缺失模拟界定复核边界。
+
+在回流焊四通道反馈约束的15\,000台电表半合成履历上：症状查询三时段较固定查询多命中12、8、6台；189台单因测试表上显示条件重排将NLL由0.3789降至0.3323（首位命中162台，随机森林164台）且可移用树模型；接线改为$3\times14$后更新特征净增23台；重构与偏标签未稳定提升首位命中。检前显示总体AUC为0.731而同批仅0.493（源于批间分配），计量保留批内区分度（0.570）。
+
+在博世电锤10\,910台真实MES履历上：工位遮蔽注意力较硬限制树将运行与空载电流MAE降5.89\%和13.70\%（宏平均误差仍高）；117台候选中1台有主导通道有效后测且低读数复现；历史后测表明近邻预测需越界回退护栏，模拟揭示选择性缺失可反转复现次序。电表离线原型隔离实测与情景副本并复现冻结输出（偏差$\le 2.61\times10^{-7}$）。因电表半合成且错例曾反馈开发、博世缺维修真值，结果作回顾性内部评价，产线收益待现场验证。
+
+\noindent\textbf{关键词：}质量追溯，制造履历，出厂检测，证据融合，偏标签学习
+
+\cleardoublepage
+\chapternonum{Abstract}
+\begingroup
+\hyphenpenalty=10000
+\emergencystretch=2em
+Electromechanical end-of-line inspection shares one scientific problem: under mixed granularity, strict time boundaries, and incomplete repair truth, how to build auditable unit histories, exploit cross-process/station conditional coupling to rank anomalies, and bound evidence translation under limited review capacity. This thesis investigates this problem across two complementary cases: a smart meter line with controlled intervention chains and a Bosch rotary hammer line with real unlabeled MES records.
+
+A unified framework enforces dual event-time and availability-time boundaries separating decision context from post-hoc evidence, distinguishing oven feedback from board profiles on meters and initial tests from retests on hammers. On meters, a symptom-guided evidential network pairs grouped process features with wiring-parameterized display reranking; pre-inspection modeling uses physical metering features and separates batch allocation from unit selection via within-batch AUC and hypergeometric convolution. On hammer MES data, soft-prior attention performs station-masked quantile reconstruction with retest scoring and missingness simulations.
+
+On 15,000 semi-synthetic meters constrained by four reflow channels, symptom queries beat fixed queries by 12, 8, and 6 hits across three periods; reranking cut NLL from 0.3789 to 0.3323 on 189 single-cause cases (162 vs.\ 164 for random forest) and transferred to trees. Updating $3\times14$ wiring features added 23 hits; pretraining and partial labels gave no consistent gain. Display AUC fell from 0.731 to 0.493 within batches, while metering kept 0.570.
+
+On 10,910 Bosch MES records, station-masked attention cut operating and no-load current MAE by 5.89\% and 13.70\% over a tree baseline despite higher macro error; the sole flagged unit with a retest reproduced low leakage. Retest analysis motivates an out-of-support guardrail, and simulations show selective missingness can reverse recurrence ordering. The offline prototype isolates simulated copies and matches frozen outputs within $2.61\times10^{-7}$; field gains await trials.
+
+\noindent\textbf{Keywords:} quality traceability, manufacturing history, end-of-line inspection,\\evidential fusion, partial-label learning
+\par\endgroup
+\cleardoublepage

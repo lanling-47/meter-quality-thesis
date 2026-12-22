@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.sqlite*
+*.db*
+.remf_state/
+.env*
+.venv*/
+.conda*/
+ZJUThesisTemplate/out/
+**/sources/
+**/research_bundle/demo.csv
+**/production.csv
+**/source_mapping.csv
+*.npz
+*.xls*
